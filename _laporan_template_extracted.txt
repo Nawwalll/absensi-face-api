@@ -1,0 +1,431 @@
+[JUDUL PROJEK ANDA]
+LAPORAN PENGEMBANGAN APLIKASI MOBILE
+(MIT App Inventor)
+Disusun
+ Oleh:
+Nawwal
+Abyan Fahmi Iswantoro
+A
+ttila Hammurabi Duma 
+Harahap
+A
+zka Azura 
+Velian
+M
+uhammad Ghiffar Araffi
+Z
+latan Akbar 
+Arwansyah
+Kelas
+: 
+XI UMMAR KHAYYAM
+Instansi
+:
+ SMA Muhammadiyah Ahmad Dahlan Metro
+Tahun
+ Ajaran:
+ 2025/2026
+1. 
+Pendahuluan
+Pada 
+bagian
+ini
+, 
+jelaskan
+latar
+belakang
+pembuatan
+aplikasi
+. Apa 
+masalah
+ yang 
+mendasari
+ ide 
+ini
+?
+Latar 
+belakang
+pembuatan
+aplikasi
+ini
+adalah
+kebutuhan
+untuk
+membuat
+ proses 
+absensi
+siswa
+menjadi
+lebih
+cepat
+, 
+rapi
+, dan 
+sulit
+dimanipulasi
+. Pada 
+sistem
+absensi
+ manual, guru 
+atau
+petugas
+biasanya
+harus
+memanggil
+ nama 
+siswa
+satu
+ per 
+satu
+, 
+mencatat
+kehadiran
+, 
+lalu
+merekap
+ data 
+secara
+terpisah
+. Cara 
+ini
+memakan
+waktu
+, 
+rawan
+ salah input, dan 
+kurang
+efisien
+terutama
+jika
+jumlah
+siswa
+banyak
+.
+Masalah
+utama
+ yang 
+mendasari
+ ide 
+aplikasi
+ini
+adalah
+absensi
+ manual 
+masih
+bergantung
+ pada 
+pencatatan
+manusia
+ dan 
+mudah
+terjadi
+kesalahan
+, 
+seperti
+siswa
+tercatat
+hadir
+padahal
+tidak
+hadir
+, 
+keterlambatan
+rekap
+ data, 
+atau
+ data 
+absensi
+tercecer
+. Selain 
+itu
+, 
+sistem
+ manual juga 
+kurang
+mendukung
+pemantauan
+secara
+cepat
+karena
+ status 
+kehadiran
+tidak
+langsung
+tersimpan
+ dan 
+diperbarui
+secara
+ digital.
+Karena 
+itu
+, 
+aplikasi
+absensi
+berbasis
+verifikasi
+wajah
+dibuat
+ agar 
+siswa
+hanya
+bisa
+melakukan
+absensi
+jika
+wajahnya
+sesuai
+dengan
+ data yang 
+tersimpan
+ di database. 
+Dengan
+bantuan
+kamera
+ dan 
+pengenalan
+wajah
+, proses 
+absensi
+menjadi
+lebih
+otomatis
+, valid, dan 
+praktis
+digunakan
+melalui
+perangkat
+ yang 
+mudah
+diakses
+seperti
+ HP.
+2. Tujuan 
+Pengembangan
+Memenuhi
+tugas
+mata
+pelajaran
+Informatika
+.
+Mengimplementasikan
+logika
+pemrograman
+berbasis
+blok
+.
+Membuat 
+solusi
+ digital yang 
+dapat
+digunakan
+ di 
+perangkat
+ Android 
+untuk
+ [Tujuan Spesifik].
+3. 
+Deskripsi
+Aplikasi
+ 
+Nama 
+Aplikasi
+:
+ADAHIV FACE SCANNER
+Target 
+Pengguna
+:
+Siswa
+/
+i
+ Tingkat 
+SD,SMP
+,SMA/SMK
+Fungsi
+ Utama:
+Untuk
+mempermudah
+absensi
+siswa
+dengan
+ model Face Au
+thentication Recognizer dan 
+menghindari
+dari
+ yang nama 
+nya
+titip
+absen
+.
+4. Designer View
+Bagian 
+ini
+merinci
+komponen
+ visual yang 
+digunakan
+.
+Screen1
+<w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblpPr w:vertAnchor="text" w:tblpX="3756" w:tblpY="-69"/><w:tblOverlap w:val="never"/><w:tblW w:w="3506" w:type="dxa"/><w:tblInd w:w="0" w:type="dxa"/><w:tblCellMar><w:top w:w="69" w:type="dxa"/><w:left w:w="23" w:type="dxa"/><w:bottom w:w="0" w:type="dxa"/><w:right w:w="115" w:type="dxa"/></w:tblCellMar><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="3506"/></w:tblGrid><w:tr w:rsidR="0045539A" w14:paraId="74C46F3A" w14:textId="77777777"><w:trPr><w:trHeight w:val="320"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="3506" w:type="dxa"/><w:tcBorders><w:top w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="459EB64D" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:proofErr w:type="spellStart"/><w:r><w:rPr><w:b/></w:rPr><w:t>Kegunaan
+<w:trPr><w:trHeight w:val="343"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="3506" w:type="dxa"/><w:tcBorders><w:top w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="2EEBFA4F" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:proofErr w:type="spellStart"/><w:r><w:t>Mengeksekusi
+perintah
+utama
+<w:trPr><w:trHeight w:val="320"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="3506" w:type="dxa"/><w:tcBorders><w:top w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="2FF6521F" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:proofErr w:type="spellStart"/><w:r><w:t>Menampilkan
+ ikon 
+aplikasi
+<w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblpPr w:vertAnchor="text" w:tblpX="1893" w:tblpY="274"/><w:tblOverlap w:val="never"/><w:tblW w:w="1818" w:type="dxa"/><w:tblInd w:w="0" w:type="dxa"/><w:tblCellMar><w:top w:w="69" w:type="dxa"/><w:left w:w="23" w:type="dxa"/><w:bottom w:w="0" w:type="dxa"/><w:right w:w="115" w:type="dxa"/></w:tblCellMar><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="1818"/></w:tblGrid><w:tr w:rsidR="0045539A" w14:paraId="3EB43DFE" w14:textId="77777777"><w:trPr><w:trHeight w:val="320"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="1818" w:type="dxa"/><w:tcBorders><w:top w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="3584B22D" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:r><w:t>Button
+<w:trPr><w:trHeight w:val="343"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="1818" w:type="dxa"/><w:tcBorders><w:top w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="23BB045B" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:r><w:t>Image
+<w:trPr><w:trHeight w:val="320"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="1818" w:type="dxa"/><w:tcBorders><w:top w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="78467B2E" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:r><w:t>Storage
+<w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblpPr w:vertAnchor="text" w:tblpXSpec="right" w:tblpY="274"/><w:tblOverlap w:val="never"/><w:tblW w:w="1855" w:type="dxa"/><w:tblInd w:w="0" w:type="dxa"/><w:tblCellMar><w:top w:w="69" w:type="dxa"/><w:left w:w="23" w:type="dxa"/><w:bottom w:w="0" w:type="dxa"/><w:right w:w="115" w:type="dxa"/></w:tblCellMar><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="1855"/></w:tblGrid><w:tr w:rsidR="0045539A" w14:paraId="779D5627" w14:textId="77777777"><w:trPr><w:trHeight w:val="320"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="1855" w:type="dxa"/><w:tcBorders><w:top w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="2119D8C2" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:proofErr w:type="spellStart"/><w:r><w:rPr><w:b/></w:rPr><w:t>Btn_Proses
+<w:trPr><w:trHeight w:val="343"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="1855" w:type="dxa"/><w:tcBorders><w:top w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="69FF018A" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:proofErr w:type="spellStart"/><w:r><w:rPr><w:b/></w:rPr><w:t>Img_Logo
+<w:trPr><w:trHeight w:val="320"/></w:trPr><w:tc><w:tcPr><w:tcW w:w="1855" w:type="dxa"/><w:tcBorders><w:top w:val="double" w:sz="6" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:bottom w:val="single" w:sz="6" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="6" w:space="0" w:color="000000"/></w:tcBorders></w:tcPr><w:p w14:paraId="2E0E22BB" w14:textId="77777777" w:rsidR="0045539A" w:rsidRDefault="00000000"><w:pPr><w:spacing w:after="0" w:line="259" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:r><w:rPr><w:b/></w:rPr><w:t>TinyDB1
+Nama 
+Komponen
+ Jenis 
+Komponen
+Menyimpan
+ data 
+secara
+lokal
+ di HP
+(Masukkan Screenshot 
+tampilan
+Designer
+ Anda di MIT App Inventor di 
+bawah
+tabel
+ini
+) 
+Jika 
+menggunakan
+lebih
+dari
+satu
+tampilan
+maka
+lanjutkan
+rinciannya
+.
+Screen2
+Screen3…… 
+dst
+5. Code Block
+Jelaskan
+alur
+logika
+ program Anda. 
+Sertakan
+gambar
+blok
+kode
+.
+Logika Event:
+ (
+Contoh
+: 
+Menjelaskan
+apa
+ yang 
+terjadi
+saat
+ Screen1.Initialize).
+Logika Perhitungan:
+ (
+Contoh
+: 
+Menjelaskan
+rumus
+matematika
+ yang 
+ditanamkan
+ pada 
+blok
+).
+(Saran: Masukkan Screenshot 
+Blocks
+ Anda di 
+sini
+)
+6. Hasil Akhir
+Laporkan
+hasil
+pengujian
+aplikasi
+ pada 
+perangkat
+ Android:
+Tampilan
+ Layar:
+ (
+Sertakan
+foto
+aplikasi
+saat
+terbuka
+ di HP).
+Validasi
+ Fungsi:
+Aplikasi
+telah
+diuji
+ dan 
+mampu
+menjalankan
+fungsi
+Face Authentication Recognizer 
+dengan
+waktu
+respons
+ yang 
+cepat
+.
+Link File (
+Opsional
+):
+Sertakan
+ link Google Drive 
+jika
+ Anda 
+ingin
+melampirkan
+ file .
+apk
+atau
+ .
+aia
+.
+7. Kesimpulan
+Berdasarkan
+pengerjaan
+projek
+ini
+, 
+dapat
+disimpulkan
+bahwa
+aplikasi
+ADAHIV FACE SCANNER
+dapat
+berjalan
+dengan
+baik
+ pada platform Android. Kendala yang 
+ditemukan
+selama
+pengembangan
+adalah
+masih
+pemula
+, 
+namun
+berhasil
+diatasi
+dengan
+belajar
+.
+Pengembangan
+selanjutnya
+diharapkan
+dapat
+menambahkan
+fitur
+Synchronized to other Security System.

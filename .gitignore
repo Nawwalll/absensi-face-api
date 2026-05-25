@@ -1,0 +1,10 @@
+.venv/
+.run/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+uvicorn.*.log
+*.cmd.log
+.DS_Store
+Thumbs.db

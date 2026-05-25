@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: absensi-face-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: ABSENSI_DATA_DIR
+        value: /data
+      - key: ABSENSI_DATASET_DIR
+        value: /data/dataset
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1

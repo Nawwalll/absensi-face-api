@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Absensi Wajah</title>
+  <style>
+    :root {
+      --bg: #eef2f7;
+      --ink: #122033;
+      --muted: #65758b;
+      --card: #ffffff;
+      --line: #d7dfec;
+      --primary: #1d5fbf;
+      --primary-dark: #164a94;
+      --accent: #00a85a;
+      --warn: #f4b740;
+      --danger: #cc3540;
+      --scan: #35e8ff;
+      --shadow: 0 16px 38px rgba(18, 32, 51, .13);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% -10%, rgba(29, 95, 191, .18), transparent 38%),
+        linear-gradient(145deg, #f8fbff 0%, var(--bg) 58%, #e6edf7 100%);
+      font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+    }
+
+    button, input { font: inherit; }
+
+    .app {
+      width: min(100%, 520px);
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 18px 14px 28px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 22px 18px;
+      color: #fff;
+      border-radius: 28px;
+      background: linear-gradient(135deg, var(--primary) 0%, #123e80 100%);
+      box-shadow: var(--shadow);
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      right: -42px;
+      top: -32px;
+      width: 150px;
+      height: 150px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .13);
+    }
+
+    .eyebrow {
+      position: relative;
+      margin: 0 0 6px;
+      color: rgba(255, 255, 255, .75);
+      font-size: 13px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      position: relative;
+      margin: 0;
+      font-size: 27px;
+      line-height: 1.12;
+    }
+
+    .today {
+      position: relative;
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      margin-top: 14px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .14);
+      font-size: 14px;
+    }
+
+    .panel {
+      margin-top: 16px;
+      padding: 15px;
+      border: 1px solid rgba(215, 223, 236, .85);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, .88);
+      box-shadow: 0 10px 28px rgba(18, 32, 51, .08);
+      backdrop-filter: blur(14px);
+    }
+
+    .panel-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .choice {
+      min-height: 54px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      color: var(--ink);
+      background: #fff;
+      text-align: left;
+      box-shadow: 0 5px 14px rgba(18, 32, 51, .06);
+    }
+
+    .choice.active {
+      border-color: transparent;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    }
+
+    .choice small {
+      display: block;
+      margin-top: 2px;
+      color: inherit;
+      opacity: .72;
+    }
+
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-top: 14px;
+    }
+
+    .back, .primary {
+      border: 0;
+      border-radius: 16px;
+      padding: 12px 14px;
+      font-weight: 700;
+    }
+
+    .back {
+      color: var(--primary);
+      background: #e7effc;
+    }
+
+    .primary {
+      flex: 1;
+      color: #fff;
+      background: linear-gradient(135deg, var(--accent), #067a44);
+      box-shadow: 0 10px 22px rgba(0, 168, 90, .26);
+    }
+
+    .student {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #fff;
+      text-align: left;
+      box-shadow: 0 7px 18px rgba(18, 32, 51, .07);
+    }
+
+    .student.selected {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(29, 95, 191, .13);
+    }
+
+    .student strong {
+      display: block;
+      font-size: 17px;
+    }
+
+    .badge {
+      white-space: nowrap;
+      padding: 7px 10px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .badge.ok { background: var(--accent); }
+    .badge.no { background: var(--danger); }
+
+    .status {
+      min-height: 26px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .hidden { display: none !important; }
+
+    .scanner {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: grid;
+      place-items: center;
+      background: #030914;
+      color: #fff;
+    }
+
+    .scan-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scaleX(-1);
+    }
+
+    .scan-shade {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 43%, transparent 0 138px, rgba(3, 9, 20, .58) 142px),
+        linear-gradient(to bottom, rgba(3, 9, 20, .12), rgba(3, 9, 20, .62));
+    }
+
+    .scan-frame {
+      position: relative;
+      width: min(72vw, 310px);
+      height: min(72vw, 310px);
+      border: 2px solid rgba(53, 232, 255, .9);
+      border-radius: 34px;
+      box-shadow: 0 0 0 999px rgba(3, 9, 20, .32), 0 0 35px rgba(53, 232, 255, .42);
+      overflow: hidden;
+    }
+
+    .scan-frame:before, .scan-frame:after {
+      content: "";
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      border-color: #fff;
+      border-style: solid;
+    }
+
+    .scan-frame:before {
+      left: 13px;
+      top: 13px;
+      border-width: 4px 0 0 4px;
+      border-radius: 18px 0 0 0;
+    }
+
+    .scan-frame:after {
+      right: 13px;
+      bottom: 13px;
+      border-width: 0 4px 4px 0;
+      border-radius: 0 0 18px 0;
+    }
+
+    .scan-line {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      height: 3px;
+      border-radius: 99px;
+      background: var(--scan);
+      box-shadow: 0 0 18px var(--scan);
+      animation: scan 1.9s ease-in-out infinite;
+    }
+
+    @keyframes scan {
+      0%, 100% { top: 18%; }
+      50% { top: 80%; }
+    }
+
+    .scan-hud {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 22px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .scan-card {
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 20px;
+      background: rgba(6, 16, 34, .78);
+      backdrop-filter: blur(12px);
+    }
+
+    .scan-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .scan-actions button {
+      flex: 1;
+      border: 0;
+      border-radius: 16px;
+      padding: 12px;
+      color: #fff;
+      font-weight: 800;
+      background: rgba(255, 255, 255, .18);
+    }
+
+    .scan-actions .send {
+      background: linear-gradient(135deg, var(--accent), #087747);
+    }
+
+    .file-fallback {
+      width: 100%;
+      padding: 12px;
+      border: 1px dashed rgba(255, 255, 255, .38);
+      border-radius: 16px;
+      color: #fff;
+      background: rgba(255, 255, 255, .10);
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">Absensi Wajah</p>
+      <h1 id="appTitle">Scan, identifikasi, lalu verifikasi wajah.</h1>
+      <div class="today" id="todayText">Memuat tanggal...</div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title">
+        <span>Pilih Hari</span>
+        <span id="syncText">-</span>
+      </div>
+      <div class="grid" id="dateGrid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title">
+        <span>Pilih Angkatan</span>
+        <span id="cohortHint">Home</span>
+      </div>
+      <div class="grid" id="cohortGrid"></div>
+    </section>
+
+    <section class="panel hidden" id="classPanel">
+      <div class="panel-title">
+        <span>Pilih Kelas</span>
+        <span id="classHint">-</span>
+      </div>
+      <div class="grid" id="classGrid"></div>
+    </section>
+
+    <section class="panel hidden" id="studentPanel">
+      <div class="panel-title">
+        <span>Pilih Siswa</span>
+        <span id="studentHint">-</span>
+      </div>
+      <div id="studentList"></div>
+      <div class="toolbar">
+        <button class="back" id="refreshBtn" type="button">Refresh</button>
+        <button class="primary" id="absenBtn" type="button">ABSEN</button>
+      </div>
+      <div class="status" id="statusText">Pilih kelas dan siswa terlebih dahulu.</div>
+    </section>
+  </main>
+
+  <section class="scanner hidden" id="scanner">
+    <video class="scan-video" id="scanVideo" autoplay playsinline muted></video>
+    <canvas id="scanCanvas" class="hidden"></canvas>
+    <div class="scan-shade"></div>
+    <div class="scan-frame">
+      <div class="scan-line"></div>
+    </div>
+    <div class="scan-hud">
+      <div class="scan-card">
+        <strong id="scanTitle">Memulai scanner...</strong>
+        <div id="scanInfo">Pastikan wajah berada di tengah kotak dan terang.</div>
+      </div>
+      <div class="scan-actions">
+        <button type="button" id="closeScan">Batal</button>
+        <button type="button" class="send" id="snapBtn">Scan Sekarang</button>
+      </div>
+    </div>
+    <input id="fileFallback" type="file" accept="image/*" capture="user" class="file-fallback hidden">
+  </section>
+
+  <script>
+    const state = {
+      dates: [],
+      selectedDate: "",
+      selectedCohort: "",
+      selectedClass: "",
+      selectedStudent: "",
+      stream: null,
+      timer: null,
+      cameraBlocked: false,
+      cameraConfig: {
+        camera_access_mode: "webcam",
+        allow_file_fallback: true,
+        min_scan_seconds: 1.8,
+        scan_box_ratio: 0.72,
+        texts: {
+          idle: "Arahkan wajah ke kamera",
+          scanning: "Scan adaptif berjalan ..."
+        }
+      }
+    };
+
+    const el = (id) => document.getElementById(id);
+
+    function setStatus(message, danger = false) {
+      el("statusText").textContent = message;
+      el("statusText").style.color = danger ? "var(--danger)" : "var(--muted)";
+    }
+
+    async function api(path, options = {}) {
+      const response = await fetch(path, options);
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
+    }
+
+    function applyCameraFrameRatio(ratioValue) {
+      const ratio = Number(ratioValue);
+      if (!Number.isFinite(ratio) || ratio <= 0 || ratio > 0.95) return;
+      const ratioPercent = Math.round(ratio * 100);
+      const frame = document.querySelector(".scan-frame");
+      frame.style.width = `min(${ratioPercent}vw, 310px)`;
+      frame.style.height = `min(${ratioPercent}vw, 310px)`;
+    }
+
+    async function loadCameraConfig() {
+      const candidates = ["/camera-ui-config", "/webcam-ui-config", "/camera-config"];
+      for (const path of candidates) {
+        try {
+          const cfg = await api(path);
+          state.cameraConfig = {
+            ...state.cameraConfig,
+            ...cfg,
+            texts: { ...state.cameraConfig.texts, ...(cfg.texts || {}) }
+          };
+          applyCameraFrameRatio(state.cameraConfig.scan_box_ratio);
+          return;
+        } catch (_err) {
+          // Coba endpoint alias berikutnya.
+        }
+      }
+    }
+
+    function button(label, small, active, onClick) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "choice" + (active ? " active" : "");
+      btn.innerHTML = small ? `${label}<small>${small}</small>` : label;
+      btn.addEventListener("click", onClick);
+      return btn;
+    }
+
+    function renderDates() {
+      const grid = el("dateGrid");
+      grid.innerHTML = "";
+      state.dates.forEach((item) => {
+        grid.appendChild(button(
+          item.label || item.date,
+          item.date,
+          item.date === state.selectedDate,
+          () => {
+            state.selectedDate = item.date;
+            renderDates();
+            if (state.selectedClass) loadStudents();
+          }
+        ));
+      });
+    }
+
+    async function loadHome() {
+      try {
+        const data = await api("/home");
+        el("appTitle").textContent = data.title || "Scan, identifikasi, lalu verifikasi wajah.";
+        state.dates = data.week_dates || data.dates || [];
+        state.selectedDate = data.today || (state.dates[0] && state.dates[0].date) || "";
+        el("todayText").textContent = "Tanggal: " + (state.selectedDate || "-");
+        el("syncText").textContent = data.updated_at || "online";
+        renderDates();
+
+        const grid = el("cohortGrid");
+        grid.innerHTML = "";
+        (data.cohorts || []).forEach((name) => {
+          grid.appendChild(button(name, "Pilih angkatan", name === state.selectedCohort, () => loadClasses(name)));
+        });
+        setStatus("Pilih angkatan, kelas, lalu siswa untuk mulai scan.");
+      } catch (err) {
+        setStatus("Gagal memuat /home. Cek backend dan base URL. " + err.message, true);
+      }
+    }
+
+    async function loadClasses(cohort) {
+      try {
+        state.selectedCohort = cohort;
+        state.selectedClass = "";
+        state.selectedStudent = "";
+        el("classHint").textContent = cohort;
+        el("classPanel").classList.remove("hidden");
+        el("studentPanel").classList.add("hidden");
+        el("cohortHint").textContent = cohort;
+
+        const data = await api("/classes?cohort_name=" + encodeURIComponent(cohort));
+        const grid = el("classGrid");
+        grid.innerHTML = "";
+        (data.classes || []).forEach((name) => {
+          grid.appendChild(button(name, "Buka daftar siswa", name === state.selectedClass, () => loadStudents(name)));
+        });
+        setStatus("Kelas untuk " + cohort + " berhasil dimuat.");
+      } catch (err) {
+        setStatus("Gagal load classes. " + err.message, true);
+      }
+    }
+
+    async function loadStudents(className = state.selectedClass) {
+      try {
+        state.selectedClass = className;
+        state.selectedStudent = "";
+        el("studentPanel").classList.remove("hidden");
+        el("studentHint").textContent = className;
+        setStatus("Memuat siswa...");
+
+        const url = "/students?class_name=" + encodeURIComponent(className) +
+          "&date=" + encodeURIComponent(state.selectedDate);
+        const data = await api(url);
+        renderStudents(data.students || []);
+        setStatus("Pilih nama sesuai wajah yang akan discan.");
+      } catch (err) {
+        setStatus("Gagal load siswa. " + err.message, true);
+      }
+    }
+
+    function renderStudents(students) {
+      const list = el("studentList");
+      list.innerHTML = "";
+      students.forEach((student) => {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "student" + (student.name === state.selectedStudent ? " selected" : "");
+        row.innerHTML = `
+          <span><strong>${student.name}</strong><small>${student.status ? "Sudah Absen" : "Belum Absen"}</small></span>
+          <span class="badge ${student.status ? "ok" : "no"}">${student.status ? "OK" : "Belum"}</span>
+        `;
+        row.addEventListener("click", () => {
+          state.selectedStudent = student.name;
+          renderStudents(students);
+          setStatus("Target scan: " + state.selectedStudent);
+        });
+        list.appendChild(row);
+      });
+    }
+
+    async function startScanner() {
+      if (!state.selectedClass) return setStatus("Pilih kelas dulu.", true);
+      if (!state.selectedStudent) return setStatus("Pilih siswa dulu.", true);
+
+      el("scanner").classList.remove("hidden");
+      el("fileFallback").classList.add("hidden");
+      el("snapBtn").textContent = "Scan Sekarang";
+      el("snapBtn").disabled = false;
+      state.cameraBlocked = false;
+      el("scanTitle").textContent = "Mode webcam aktif";
+      el("scanInfo").textContent =
+        "Target: " + state.selectedStudent + ". " + (state.cameraConfig.texts.idle || "Arahkan wajah ke kamera");
+
+      try {
+        state.stream = await navigator.mediaDevices.getUserMedia({
+          video: { facingMode: "user", width: { ideal: 720 }, height: { ideal: 720 } },
+          audio: false
+        });
+        el("scanVideo").srcObject = state.stream;
+        clearTimeout(state.timer);
+        const minSeconds = Number(state.cameraConfig.min_scan_seconds || 1.8);
+        const delayMs = Math.max(600, Math.round(minSeconds * 1000));
+        state.timer = setTimeout(captureAndVerify, delayMs);
+      } catch (err) {
+        state.cameraBlocked = true;
+        const allowFallback = Boolean(state.cameraConfig.allow_file_fallback);
+        el("scanTitle").textContent = "Akses webcam gagal";
+        if (allowFallback) {
+          el("scanInfo").textContent = "Webcam tidak tersedia di WebView ini. Gunakan foto cadangan untuk verifikasi backend.";
+          el("snapBtn").textContent = "Pilih Foto";
+          el("fileFallback").classList.remove("hidden");
+        } else {
+          el("scanInfo").textContent = "Webcam wajib aktif. Periksa izin kamera App Inventor (UsesCamera) dan izin kamera Android.";
+          el("snapBtn").disabled = true;
+        }
+      }
+    }
+
+    function stopScanner() {
+      clearTimeout(state.timer);
+      if (state.stream) state.stream.getTracks().forEach((track) => track.stop());
+      state.stream = null;
+      el("scanVideo").srcObject = null;
+      el("scanner").classList.add("hidden");
+    }
+
+    function captureAndVerify() {
+      if (state.cameraBlocked || !state.stream) {
+        if (state.cameraConfig.allow_file_fallback) {
+          el("fileFallback").click();
+        } else {
+          setStatus("Webcam tidak aktif. Izinkan akses kamera lalu coba lagi.", true);
+        }
+        return;
+      }
+
+      const video = el("scanVideo");
+      if (!video.videoWidth) {
+        if (state.cameraConfig.allow_file_fallback) {
+          el("fileFallback").click();
+        } else {
+          setStatus("Stream webcam belum siap. Coba ulang scanner.", true);
+        }
+        return;
+      }
+      const canvas = el("scanCanvas");
+      canvas.width = video.videoWidth;
+      canvas.height = video.videoHeight;
+      canvas.getContext("2d").drawImage(video, 0, 0, canvas.width, canvas.height);
+      canvas.toBlob((blob) => verifyBlob(blob), "image/jpeg", 0.92);
+    }
+
+    async function verifyBlob(blob) {
+      if (!blob) return setStatus("Gagal mengambil gambar.", true);
+      el("scanTitle").textContent = "Memverifikasi wajah...";
+      el("scanInfo").textContent = "Mengirim gambar ke backend Python.";
+      const url = "/attendance/verify-file?expected_class=" + encodeURIComponent(state.selectedClass) +
+        "&expected_student=" + encodeURIComponent(state.selectedStudent) +
+        "&date=" + encodeURIComponent(state.selectedDate);
+
+      try {
+        const data = await api(url, {
+          method: "POST",
+          headers: { "Content-Type": "image/jpeg", "Accept": "application/json" },
+          body: blob
+        });
+        stopScanner();
+        setStatus(data.message || "Verifikasi selesai.", !data.ok);
+        if (data.ok) loadStudents();
+      } catch (err) {
+        stopScanner();
+        setStatus("Verifikasi gagal. " + err.message, true);
+      }
+    }
+
+    el("absenBtn").addEventListener("click", startScanner);
+    el("refreshBtn").addEventListener("click", () => loadStudents());
+    el("closeScan").addEventListener("click", stopScanner);
+    el("snapBtn").addEventListener("click", captureAndVerify);
+    el("fileFallback").addEventListener("change", (event) => {
+      const file = event.target.files && event.target.files[0];
+      if (file) verifyBlob(file);
+    });
+
+    (async () => {
+      await loadCameraConfig();
+      await loadHome();
+    })();
+    setInterval(() => {
+      if (state.selectedClass && !document.hidden) loadStudents();
+    }, 8000);
+  </script>
+</body>
+</html>

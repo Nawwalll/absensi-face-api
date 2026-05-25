@@ -1,0 +1,3290 @@
+{
+  "meta": {
+    "school_title": "Absensi harian SMA MUAD",
+    "last_reset_date": "2026-05-25",
+    "updated_at": "2026-05-25 22:41:14"
+  },
+  "cohorts": {
+    "Kelas 1": [
+      "X Ibnu Thufail",
+      "X Biruni",
+      "X Al Haytham",
+      "X Piri Reis",
+      "X An Nafis"
+    ],
+    "Kelas 2": [
+      "XI Umar Khayyam",
+      "XI Asmai",
+      "XI Idrisi",
+      "XI Abbas",
+      "XI Az Zahrani"
+    ],
+    "Kelas 3": [
+      "XII Al Batani",
+      "XII Ar Razi",
+      "XII Al Kindi",
+      "XII Al Mas'udi",
+      "XII Ibnu Majid"
+    ]
+  },
+  "students": {
+    "X Ibnu Thufail": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "X Biruni": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "X Al Haytham": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "X Piri Reis": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "X An Nafis": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XI Umar Khayyam": [
+      "Fahmi",
+      "Nawwal",
+      "Raffi",
+      "Azka",
+      "Attila",
+      "Atan"
+    ],
+    "XI Asmai": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XI Idrisi": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XI Abbas": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XI Az Zahrani": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XII Al Batani": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XII Ar Razi": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XII Al Kindi": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XII Al Mas'udi": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ],
+    "XII Ibnu Majid": [
+      "Siswa 1",
+      "Siswa 2",
+      "Siswa 3",
+      "Siswa 4",
+      "Siswa 5",
+      "Siswa 6"
+    ]
+  },
+  "attendance_by_date": {
+    "2026-04-19": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-04-20": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-04-23": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-04-30": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-05-18": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-05-19": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-05-24": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    },
+    "2026-05-25": {
+      "X Ibnu Thufail": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Biruni": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Al Haytham": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X Piri Reis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "X An Nafis": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Umar Khayyam": {
+        "Fahmi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Nawwal": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Raffi": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Azka": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Attila": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Atan": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Asmai": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Idrisi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Abbas": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XI Az Zahrani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Batani": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ar Razi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Kindi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Al Mas'udi": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      },
+      "XII Ibnu Majid": {
+        "Siswa 1": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 2": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 3": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 4": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 5": {
+          "status": false,
+          "tanggal": ""
+        },
+        "Siswa 6": {
+          "status": false,
+          "tanggal": ""
+        }
+      }
+    }
+  }
+}
